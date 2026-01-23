@@ -29,7 +29,7 @@ NullSec SockWatch is a Secure socket connection monitor written in Nim. It provi
 - **📊 Statistics** - Comprehensive connection analytics
 - **⚡ High Performance** - Native compiled speed
 
-## 🛡️ Security Security
+## 🛡️ Security Features
 
 ```
 ┌─────────────────────────────────────────────┐
