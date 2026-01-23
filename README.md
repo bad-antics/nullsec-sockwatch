@@ -3,11 +3,11 @@
 <div align="center">
 
 ![Nim](https://img.shields.io/badge/Nim-1.6+-FFE953?style=for-the-badge&logo=nim&logoColor=black)
-![Security](https://img.shields.io/badge/Security-Hardened-red?style=for-the-badge&logo=shield)
+![Security](https://img.shields.io/badge/Security-Secure-red?style=for-the-badge&logo=shield)
 ![Memory Safe](https://img.shields.io/badge/Memory-Safe-green?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-Proprietary-purple?style=for-the-badge)
 
-**Hardened Socket Connection Monitor**
+**Secure Socket Connection Monitor**
 
 *Python-like syntax with compile-time safety*
 
@@ -19,7 +19,7 @@
 
 ## 🎯 Overview
 
-NullSec SockWatch is a hardened socket connection monitor written in Nim. It provides real-time visibility into network connections with security analysis and threat detection capabilities.
+NullSec SockWatch is a Secure socket connection monitor written in Nim. It provides real-time visibility into network connections with security analysis and threat detection capabilities.
 
 ## ✨ Features
 
@@ -29,7 +29,7 @@ NullSec SockWatch is a hardened socket connection monitor written in Nim. It pro
 - **📊 Statistics** - Comprehensive connection analytics
 - **⚡ High Performance** - Native compiled speed
 
-## 🛡️ Security Hardening
+## 🛡️ Security Security
 
 ```
 ┌─────────────────────────────────────────────┐
