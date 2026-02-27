@@ -180,7 +180,7 @@ NullSec Proprietary License - See LICENSE file for details.
 **bad-antics**
 - GitHub: [@bad-antics](https://github.com/bad-antics)
 - Website: [bad-antics.github.io](https://bad-antics.github.io)
-- Discord: [discord.gg/killers](https://discord.gg/killers)
+- Twitter: [x.com/AnonAntics](https://x.com/AnonAntics)
 
 ---
 
